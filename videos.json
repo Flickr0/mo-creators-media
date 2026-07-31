@@ -1,0 +1,154 @@
+{
+  "updated": "2026-07-31T07:00:47.015Z",
+  "reels": [
+    {
+      "file": "7_rell.mp4",
+      "title": "Reel 7",
+      "label": "REEL 7",
+      "cat": "Short Film",
+      "client": "—",
+      "year": "2026",
+      "desc": "Latest reel — fresh cut, full frame.",
+      "thumb": "▣",
+      "specs": [
+        "1080×1920",
+        "30 FPS",
+        "H.264"
+      ]
+    },
+    {
+      "file": "6_rell.mp4",
+      "title": "Reel 6",
+      "label": "REEL 6",
+      "cat": "Music Video",
+      "client": "—",
+      "year": "2026",
+      "desc": "New music video edit — rhythm and atmosphere.",
+      "thumb": "▽",
+      "specs": [
+        "1080×1920",
+        "30 FPS",
+        "H.264"
+      ]
+    },
+    {
+      "file": "5_rell.mp4",
+      "title": "Meridian",
+      "label": "MERIDIAN",
+      "cat": "Music Video",
+      "client": "Field Record",
+      "year": "2024",
+      "desc": "A quiet documentary built on natural light and patient observation.",
+      "thumb": "◊",
+      "specs": [
+        "1920×1080",
+        "24 FPS",
+        "H.265"
+      ]
+    },
+    {
+      "file": "4_rell.mp4",
+      "title": "Echo",
+      "label": "ECHO",
+      "cat": "Film Short",
+      "client": "Independent",
+      "year": "2025",
+      "desc": "The final frame — a lingering composition built for depth and atmosphere.",
+      "thumb": "◆",
+      "specs": [
+        "1920×1080",
+        "24 FPS",
+        "H.265"
+      ]
+    },
+    {
+      "file": "3_rell.mp4",
+      "title": "Drift",
+      "label": "DRIFT",
+      "cat": "Title Sequence",
+      "client": "North Archive",
+      "year": "2025",
+      "desc": "Where the atmosphere tells the story. A title sequence built for silence.",
+      "thumb": "◇",
+      "specs": [
+        "1920×1080",
+        "24 FPS",
+        "H.265"
+      ]
+    },
+    {
+      "file": "2_rell.mp4",
+      "title": "Tideline",
+      "label": "TIDELINE",
+      "cat": "Brand Story",
+      "client": "Orison",
+      "year": "2025",
+      "desc": "A quiet rhythm made from distance. Coastal atmosphere shaped by time.",
+      "thumb": "▤",
+      "specs": [
+        "3840×2160",
+        "23.976 FPS",
+        "ProRes 422"
+      ]
+    },
+    {
+      "file": "1_rell.mp4",
+      "title": "Lucent",
+      "label": "LUCENT",
+      "cat": "Campaign Film",
+      "client": "Solace Studio",
+      "year": "2026",
+      "desc": "A cinematic vertical edit exploring rhythm, atmosphere and visual storytelling.",
+      "thumb": "◈",
+      "specs": [
+        "1080×1920",
+        "30 FPS",
+        "H.264"
+      ]
+    },
+    {
+      "file": "",
+      "title": "",
+      "cat": "",
+      "client": "",
+      "year": "",
+      "desc": "",
+      "label": "",
+      "thumb": "▣",
+      "specs": [
+        "1080×1920",
+        "30 FPS",
+        "H.264"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "file": "1_edet.mp4",
+      "title": "Drift",
+      "cat": "Title Sequence",
+      "client": "North Archive",
+      "year": "2025",
+      "desc": "Where the atmosphere tells the story. A title sequence built for silence.",
+      "thumb": "◆"
+    },
+    {
+      "file": "2_edet.mp4",
+      "title": "Lucent",
+      "cat": "Campaign Film",
+      "client": "Solace Studio",
+      "year": "2026",
+      "desc": "A cinematic vertical edit exploring rhythm, atmosphere and visual storytelling.",
+      "thumb": "◇"
+    },
+    {
+      "file": "3_edet.mp4",
+      "title": "Tideline",
+      "cat": "Brand Story",
+      "client": "Orison",
+      "year": "2025",
+      "desc": "A quiet rhythm made from distance. Coastal atmosphere shaped by time.",
+      "thumb": "◊"
+    }
+  ]
+}
