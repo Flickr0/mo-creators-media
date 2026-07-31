@@ -1,21 +1,6 @@
 {
-  "updated": "2026-07-31T07:01:21.181Z",
+  "updated": "2026-07-31T07:01:50.915Z",
   "reels": [
-    {
-      "file": "7_rell.mp4",
-      "title": "Reel 7",
-      "label": "REEL 7",
-      "cat": "Short Film",
-      "client": "—",
-      "year": "2026",
-      "desc": "Latest reel — fresh cut, full frame.",
-      "thumb": "▣",
-      "specs": [
-        "1080×1920",
-        "30 FPS",
-        "H.264"
-      ]
-    },
     {
       "file": "6_rell.mp4",
       "title": "Reel 6",
@@ -25,6 +10,21 @@
       "year": "2026",
       "desc": "New music video edit — rhythm and atmosphere.",
       "thumb": "▽",
+      "specs": [
+        "1080×1920",
+        "30 FPS",
+        "H.264"
+      ]
+    },
+    {
+      "file": "7_rell.mp4",
+      "title": "Reel 7",
+      "label": "REEL 7",
+      "cat": "Short Film",
+      "client": "—",
+      "year": "2026",
+      "desc": "Latest reel — fresh cut, full frame.",
+      "thumb": "▣",
       "specs": [
         "1080×1920",
         "30 FPS",
